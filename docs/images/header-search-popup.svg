@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-labelledby="title desc">
+<title id="title">Header Search Popup for Joomla</title>
+<desc id="desc">The compact search panel opens below a search icon in the site header.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#fafcff"/><stop offset="1" stop-color="#edf2ff"/></linearGradient>
+  <linearGradient id="bar"><stop stop-color="#122952"/><stop offset="1" stop-color="#44437e"/></linearGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1.3" fill="#b3c6f5"/></pattern>
+  <filter id="shadow" x="-30%" width="160%" y="-60%" height="240%"><feDropShadow dx="0" dy="13" stdDeviation="16" flood-color="#142953" flood-opacity=".16"/></filter>
+  <g id="lens" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"><circle r="10"/><path d="M7 7l8 8"/></g>
+</defs>
+<rect width="1200" height="420" rx="24" fill="url(#bg)"/>
+<path d="M760 0H1200V420H560Z" fill="url(#dots)" opacity=".75"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#11274e">
+  <rect x="60" y="56" width="40" height="40" rx="12" fill="#3059dc"/>
+  <use href="#lens" transform="translate(78 74) scale(.85)"/>
+  <text x="116" y="82" font-size="17" font-weight="bold" letter-spacing="2">JOOMTHEME EXTENSIONS</text>
+  <g font-size="76" font-weight="bold" letter-spacing="-3">
+    <text x="56" y="186">Header Search</text><text x="56" y="263" fill="#3059dc">Popup</text>
+  </g>
+  <text x="60" y="323" font-size="24">Popup and fullscreen search for Joomla</text>
+  <text x="60" y="364" fill="#4b6080" font-size="18">Joomla 6.2.2+   ·   PHP 8.3+   ·   Open source</text>
+  <g filter="url(#shadow)">
+    <rect x="639" y="65" width="502" height="285" fill="white" rx="19"/>
+    <path d="M639 84q0-19 19-19h464q19 0 19 19v81H639Z" fill="url(#bar)"/>
+    <g fill="#e8eefb"><rect x="674" y="207" width="280" height="13" rx="6"/><rect x="674" y="281" width="434" height="9" rx="4"/><rect x="674" y="302" width="300" height="9" rx="4"/></g>
+  </g>
+  <g fill="white" font-size="18"><text x="677" y="122">Home</text><text x="765" y="122">Articles</text><text x="864" y="122">About</text></g>
+  <path d="M677 136h48" stroke="#95b0ff" stroke-width="3"/>
+  <rect x="1047" y="87" width="56" height="56" rx="10" fill="#122851"/>
+  <use href="#lens" transform="translate(1073 113)"/>
+  <g filter="url(#shadow)" fill="white">
+    <rect x="702" y="165" width="413" height="88" rx="15"/><path d="M1062 166l13-13 13 13Z"/>
+  </g>
+  <rect x="721" y="184" width="252" height="50" rx="9" fill="white" stroke="#b6c6e4"/>
+  <text x="738" y="216" font-size="19" fill="#607290">Search this site…</text>
+  <rect x="985" y="184" width="111" height="50" rx="7" fill="#122851"/>
+  <text x="1040" y="216" font-size="18" fill="white" text-anchor="middle">Search</text>
+</g></svg>

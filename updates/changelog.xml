@@ -1,1 +1,23 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<changelogs>
+  <changelog>
+    <element>mod_headersearchpro</element>
+    <type>module</type>
+    <version>2.0.0</version>
+    <addition>
+      <item>Show a built-in search button with an inline SVG icon, text or both.</item>
+      <item>Use English or Turkish site labels by leaving the placeholder and button text empty.</item>
+    </addition>
+    <change>
+      <item>Open popup and fullscreen search in a native dialog with keyboard navigation and visible focus.</item>
+      <item>Hide the positioning arrow on mobile and move the popup close button beside the input.</item>
+      <item>Keep existing settings and menu assignments while moving updates to GitHub.</item>
+    </change>
+    <remove>
+      <item>Remove commercial activation, locally stored license credentials and the paid update connection.</item>
+    </remove>
+    <note>
+      <item>Requires Joomla 6.2.2 or later in the Joomla 6 series and PHP 8.3 or later.</item>
+    </note>
+  </changelog>
+</changelogs>

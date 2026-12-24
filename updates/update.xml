@@ -1,1 +1,22 @@
-
+<?xml version="1.0" encoding="utf-8"?>
+<updates>
+  <update>
+    <name>Header Search Popup</name>
+    <description>Header Search Popup 2.0.0 for Joomla 6.2.2 and later in the Joomla 6 series.</description>
+    <element>mod_headersearchpro</element>
+    <type>module</type>
+    <client>site</client>
+    <version>2.0.0</version>
+    <infourl title="Release notes">https://github.com/JoomTheme-Extensions/HeaderSearchPopup/releases/tag/v2.0.0</infourl>
+    <changelogurl>https://raw.githubusercontent.com/JoomTheme-Extensions/HeaderSearchPopup/main/updates/changelog.xml</changelogurl>
+    <downloads>
+      <downloadurl type="full" format="zip">https://github.com/JoomTheme-Extensions/HeaderSearchPopup/releases/download/v2.0.0/mod_headersearchpopup-2.0.0.zip</downloadurl>
+    </downloads>
+    <sha256>45eaf8fd9e72a8f1df4ee94becae8130c6e19434487331d54b96727a69f0c1c9</sha256>
+    <tags><tag>stable</tag></tags>
+    <maintainer>JoomTheme Extensions</maintainer>
+    <maintainerurl>https://github.com/JoomTheme-Extensions</maintainerurl>
+    <targetplatform name="joomla" version="6\.(?:2\.(?:[2-9]|[1-9][0-9]+)|(?:[3-9]|[1-9][0-9]+)\.[0-9]+)(?:$|-)"/>
+    <php_minimum>8.3.0</php_minimum>
+  </update>
+</updates>
